@@ -3884,6 +3884,7 @@ name = "numerical_analysis"
 version = "0.1.0"
 dependencies = [
  "bevy",
+ "bytemuck",
 ]
 
 [[package]]

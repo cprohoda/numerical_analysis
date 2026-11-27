@@ -1,3 +1,14 @@
+use bevy::prelude::*;
+
+mod render;
+mod simulation;
+
 fn main() {
-    println!("Hello, world!");
+    App::new()
+        .add_plugins((
+            DefaultPlugins,
+            render::RenderPlugin,
+            simulation::SimulationPlugin,
+        ))
+        .run();
 }
